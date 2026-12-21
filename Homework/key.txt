@@ -1,2 +1,1 @@
 apple river window forest summer pencil garden mountain coffee rocket
-посчитать количество слов в файле построчно, слова и коливо слов в строке.
